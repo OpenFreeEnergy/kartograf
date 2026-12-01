@@ -24,26 +24,25 @@ classifiers = [
 dynamic = [ "version" ]
 dependencies = [
   "dill",
-  "gufe >=1.11",
+  "gufe>=1.11",
   "numpy",
   "rdkit",
   "scipy",
 ]
-urls.Homepage = "https://github.com/OpenFreeEnergy/kartograf"
-[project.optional-dependencies]
-test = [
-  "pytest",
-  "pytest-cov",
-  "pytest-xdist",
+optional-dependencies.test = [
   "coverage",
   "mypy",
   "nbval",
+  "pytest",
+  "pytest-cov",
+  "pytest-xdist",
   "sybil",
 ]
-viz = [
+optional-dependencies.viz = [
   "ipywidgets",
-  "py3Dmol",
+  "py3dmol",
 ]
+urls.Homepage = "https://github.com/OpenFreeEnergy/kartograf"
 
 [dependency-groups]
 docs = [ "ofe-sphinx-theme @ git+https://github.com/OpenFreeEnergy/ofe-sphinx-theme@v0.2.1" ]
