@@ -22,7 +22,26 @@ classifiers = [
   "Programming Language :: Python :: 3.14",
 ]
 dynamic = [ "version" ]
-dependencies = []
+dependencies = [
+  "dill",
+  "gufe>=1.11",
+  "numpy",
+  "rdkit",
+  "scipy",
+]
+optional-dependencies.test = [
+  "coverage",
+  "mypy",
+  "nbval",
+  "pytest",
+  "pytest-cov",
+  "pytest-xdist",
+  "sybil",
+]
+optional-dependencies.viz = [
+  "ipywidgets",
+  "py3dmol",
+]
 urls.Homepage = "https://github.com/OpenFreeEnergy/kartograf"
 
 [dependency-groups]
